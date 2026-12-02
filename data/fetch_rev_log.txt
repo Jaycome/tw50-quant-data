@@ -1,14 +1,22 @@
-EMPTY https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_1_0.html tables= 68
+MISS https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_1_0.html URLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))
 MISS https://mops.twse.com.tw/nas/t21/sii/t21sc03_113_1_0.html <HTTPError 404: ''>
 MOPS probe failed -> fallback to FinMind
-FinMind fallback for 795 stocks
-FM progress 0 / 795 rows 178 fails 0
-FM progress 50 / 795 rows 8944 fails 0
-FM progress 100 / 795 rows 17400 fails 0
-FM progress 150 / 795 rows 26300 fails 0
-FM progress 200 / 795 rows 35201 fails 0
-FM progress 250 / 795 rows 43659 fails 0
-FM progress 300 / 795 rows 52532 fails 0
+FinMind fallback for 803 stocks
+FM progress 0 / 803 rows 179 fails 0
+FM progress 50 / 803 rows 9129 fails 0
+FM progress 100 / 803 rows 17700 fails 0
+FM progress 150 / 803 rows 26650 fails 0
+FM progress 200 / 803 rows 35601 fails 0
+FM progress 250 / 803 rows 44133 fails 0
+FM progress 300 / 803 rows 53057 fails 0
+FM-ERR 3088 <HTTPError 402: 'Payment Required'>
+FM-ERR 3088 <HTTPError 402: 'Payment Required'>
+FM-ERR 3088 <HTTPError 402: 'Payment Required'>
+FM-ERR 3088 <HTTPError 402: 'Payment Required'>
+FM-ERR 3090 <HTTPError 402: 'Payment Required'>
+FM-ERR 3090 <HTTPError 402: 'Payment Required'>
+FM-ERR 3090 <HTTPError 402: 'Payment Required'>
+FM-ERR 3090 <HTTPError 402: 'Payment Required'>
 FM-ERR 3105 <HTTPError 402: 'Payment Required'>
 FM-ERR 3105 <HTTPError 402: 'Payment Required'>
 FM-ERR 3105 <HTTPError 402: 'Payment Required'>
@@ -168,21 +176,33 @@ FM-ERR 3339 <HTTPError 402: 'Payment Required'>
 FM-ERR 3356 <HTTPError 402: 'Payment Required'>
 FM-ERR 3356 <HTTPError 402: 'Payment Required'>
 FM-ERR 3356 <HTTPError 402: 'Payment Required'>
-FM-ERR 3356 <HTTPError 402: 'Payment Required'>
-FM-ERR 3357 <HTTPError 402: 'Payment Required'>
-FM-ERR 3357 <HTTPError 402: 'Payment Required'>
-FM-ERR 3357 <HTTPError 402: 'Payment Required'>
-FM-ERR 3357 <HTTPError 402: 'Payment Required'>
-FM progress 350 / 795 rows 54134 fails 41
-FM progress 400 / 795 rows 62946 fails 41
-FM progress 450 / 795 rows 70218 fails 41
-FM progress 500 / 795 rows 78374 fails 41
-FM progress 550 / 795 rows 87262 fails 41
-FM progress 600 / 795 rows 96094 fails 41
+FM progress 350 / 803 rows 54668 fails 41
+FM progress 400 / 803 rows 63581 fails 41
+FM progress 450 / 803 rows 71103 fails 41
+FM progress 500 / 803 rows 79326 fails 41
+FM progress 550 / 803 rows 88255 fails 41
+FM progress 600 / 803 rows 97195 fails 41
+FM-ERR 6605 <HTTPError 402: 'Payment Required'>
+FM-ERR 6605 <HTTPError 402: 'Payment Required'>
+FM-ERR 6605 <HTTPError 402: 'Payment Required'>
+FM-ERR 6605 <HTTPError 402: 'Payment Required'>
+FM-ERR 6613 <HTTPError 402: 'Payment Required'>
+FM-ERR 6613 <HTTPError 402: 'Payment Required'>
+FM-ERR 6613 <HTTPError 402: 'Payment Required'>
+FM-ERR 6613 <HTTPError 402: 'Payment Required'>
+FM-ERR 6620 <HTTPError 402: 'Payment Required'>
+FM-ERR 6620 <HTTPError 402: 'Payment Required'>
+FM-ERR 6620 <HTTPError 402: 'Payment Required'>
+FM-ERR 6620 <HTTPError 402: 'Payment Required'>
+FM-ERR 6640 <HTTPError 402: 'Payment Required'>
+FM-ERR 6640 <HTTPError 402: 'Payment Required'>
+FM-ERR 6640 <HTTPError 402: 'Payment Required'>
+FM-ERR 6640 <HTTPError 402: 'Payment Required'>
 FM-ERR 6643 <HTTPError 402: 'Payment Required'>
 FM-ERR 6643 <HTTPError 402: 'Payment Required'>
 FM-ERR 6643 <HTTPError 402: 'Payment Required'>
 FM-ERR 6643 <HTTPError 402: 'Payment Required'>
+FM progress 650 / 803 rows 103541 fails 46
 FM-ERR 6658 <HTTPError 402: 'Payment Required'>
 FM-ERR 6658 <HTTPError 402: 'Payment Required'>
 FM-ERR 6658 <HTTPError 402: 'Payment Required'>
@@ -199,7 +219,6 @@ FM-ERR 6669 <HTTPError 402: 'Payment Required'>
 FM-ERR 6669 <HTTPError 402: 'Payment Required'>
 FM-ERR 6669 <HTTPError 402: 'Payment Required'>
 FM-ERR 6669 <HTTPError 402: 'Payment Required'>
-FM progress 650 / 795 rows 102101 fails 46
 FM-ERR 6670 <HTTPError 402: 'Payment Required'>
 FM-ERR 6670 <HTTPError 402: 'Payment Required'>
 FM-ERR 6670 <HTTPError 402: 'Payment Required'>
@@ -331,20 +350,7 @@ FM-ERR 6829 <HTTPError 402: 'Payment Required'>
 FM-ERR 6830 <HTTPError 402: 'Payment Required'>
 FM-ERR 6830 <HTTPError 402: 'Payment Required'>
 FM-ERR 6830 <HTTPError 402: 'Payment Required'>
-FM-ERR 6830 <HTTPError 402: 'Payment Required'>
-FM-ERR 6831 <HTTPError 402: 'Payment Required'>
-FM-ERR 6831 <HTTPError 402: 'Payment Required'>
-FM-ERR 6831 <HTTPError 402: 'Payment Required'>
-FM-ERR 6831 <HTTPError 402: 'Payment Required'>
-FM-ERR 6841 <HTTPError 402: 'Payment Required'>
-FM-ERR 6841 <HTTPError 402: 'Payment Required'>
-FM-ERR 6841 <HTTPError 402: 'Payment Required'>
-FM-ERR 6841 <HTTPError 402: 'Payment Required'>
-FM-ERR 6854 <HTTPError 402: 'Payment Required'>
-FM-ERR 6854 <HTTPError 402: 'Payment Required'>
-FM-ERR 6854 <HTTPError 402: 'Payment Required'>
-FM-ERR 6854 <HTTPError 402: 'Payment Required'>
-FM-ERR 6862 <HTTPError 402: 'Payment Required'>
-FM progress 700 / 795 rows 102655 fails 82
-FM progress 750 / 795 rows 108385 fails 82
-saved 116008 rows, 179 months
+FM progress 700 / 803 rows 104319 fails 82
+FM progress 750 / 803 rows 109297 fails 82
+FM progress 800 / 803 rows 118015 fails 82
+saved 118373 rows, 180 months
